@@ -21,6 +21,7 @@ vector<int> flightBookings(vector<vector<int>>& bookings, int n) {
     return res;
 }
 
+
 int main() {
     vector<vector<int>> a = {{1, 2, 10}, {2, 3, 20}, {2, 5, 25}};
     vector<vector<int>> b = {{1, 2, 10}, {2, 2, 15}};
